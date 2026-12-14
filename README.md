@@ -35,10 +35,19 @@ SMC_AI/
 ├── requirements.txt
 ├── outputs/                  # 分布图、混淆矩阵、调参表与曲线
 └── docs/
-    ├── 实验报告.txt           # 可提交实验报告正文
-    ├── 报告底稿.txt           # 撰写提纲与结果备忘
-    └── assignment/           # 课程任务书截图
+    ├── 实验报告_最终提交版.docx  # 含图表的最终提交 Word
+    ├── 实验报告.txt              # 报告纯文本版
+    ├── 报告底稿.txt              # 撰写提纲与结果备忘
+    └── assignment/              # 课程任务书截图
 ```
+
+重新生成 Word（需 `python-docx`）：
+
+```bash
+pip install python-docx
+python scripts/build_report_docx.py
+```
+
 
 ## 主要结果（本仓库已跑通）
 
