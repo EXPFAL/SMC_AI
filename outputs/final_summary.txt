@@ -1,0 +1,7 @@
+lr=0.001
+batch_size=16
+epochs=10
+seed=42
+test_accuracy=0.986100
+test_macro_f1=0.985809
+tuning_rows=6
